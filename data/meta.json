@@ -1,9 +1,9 @@
 {
-  "title": "UASZoneVersion_2026_12_19T11_38_56_804167Z",
-  "crc": "C048DBE9",
+  "title": "UASZoneVersion_2026_12_21T10_31_08_718677Z",
+  "crc": "44784E94",
   "description": "The data set is provided by SJSC “Latvijas gaisa satiksme”. The data set contains information about restrictions and conditions over and in the vicinity of objects of national and public interest, permanent and temporary airspace structure elements that may affect the operation of UA flights",
-  "zoneCount": 457,
-  "volumeCount": 832,
+  "zoneCount": 454,
+  "volumeCount": 829,
   "sourceUrl": "https://drz.lv/api/v1/export-history/UASZoneVersion",
-  "generatedAt": "2026-12-20T10:09:28.602Z"
+  "generatedAt": "2026-12-21T11:50:21.529Z"
 }
